@@ -82,16 +82,35 @@ struct CameraView: UIViewRepresentable {
         private func configureSession() {
             guard let preview else { return }
             session.beginConfiguration()
-            session.sessionPreset = .hd1280x720
+            session.sessionPreset = .high
 
-            // Front camera (non-mirrored preview)
-            guard let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .front),
+            // Prefer ultra-wide front camera for better full-body framing when available.
+            let discovery = AVCaptureDevice.DiscoverySession(
+                deviceTypes: [.builtInUltraWideCamera, .builtInWideAngleCamera],
+                mediaType: .video,
+                position: .front
+            )
+
+            guard let device = discovery.devices.first
+                    ?? AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .front),
                   let input = try? AVCaptureDeviceInput(device: device),
                   session.canAddInput(input) else {
                 print("❌ Could not create camera input")
                 session.commitConfiguration(); return
             }
             session.addInput(input)
+
+            // Ensure we stay at minimum zoom so users are not unintentionally cropped.
+            if device.isRampingVideoZoom == false {
+                do {
+                    try device.lockForConfiguration()
+                    let minZoom = max(device.minAvailableVideoZoomFactor, 1.0)
+                    device.videoZoomFactor = minZoom
+                    device.unlockForConfiguration()
+                } catch {
+                    print("⚠️ Could not set min zoom: \(error)")
+                }
+            }
 
             // Output
             output.setSampleBufferDelegate(self, queue: frameQueue)
@@ -118,6 +137,9 @@ struct CameraView: UIViewRepresentable {
                 if conn.isVideoMirroringSupported {
                     conn.automaticallyAdjustsVideoMirroring = false
                     conn.isVideoMirrored = false
+                }
+                if conn.isVideoStabilizationSupported {
+                    conn.preferredVideoStabilizationMode = .off
                 }
             }
 
