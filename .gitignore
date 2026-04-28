@@ -1,0 +1,14 @@
+.venv/
+
+# Python / local environment
+.venv/
+__pycache__/
+*.pyc
+
+# ML generated data and processed datasets
+ml/processed/
+PhysioMe./ml/processed/
+*.npz
+
+# macOS
+.DS_Store

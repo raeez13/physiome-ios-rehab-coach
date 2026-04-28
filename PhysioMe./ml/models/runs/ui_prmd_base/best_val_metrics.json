@@ -1,0 +1,44 @@
+{
+  "accuracy": 0.631578947368421,
+  "confusion_matrix": [
+    [
+      10,
+      7,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "macro_f1": 0.3681257014590347,
+  "macro_precision": 0.40740740740740744,
+  "macro_recall": 0.5294117647058824,
+  "per_class": {
+    "OK": {
+      "f1": 0.7407407407407407,
+      "precision": 1.0,
+      "recall": 0.5882352941176471,
+      "support": 17
+    },
+    "STRUGGLE": {
+      "f1": 0.36363636363636365,
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "support": 2
+    },
+    "UNSAFE": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 0
+    }
+  },
+  "support": 19
+}

@@ -1,0 +1,154 @@
+{
+  "accuracy": 0.3439024390243902,
+  "confusion_matrix": [
+    [
+      43,
+      55,
+      3,
+      6,
+      1
+    ],
+    [
+      44,
+      75,
+      0,
+      39,
+      0
+    ],
+    [
+      11,
+      18,
+      0,
+      3,
+      0
+    ],
+    [
+      6,
+      45,
+      0,
+      23,
+      0
+    ],
+    [
+      17,
+      21,
+      0,
+      0,
+      0
+    ]
+  ],
+  "input_summary": {
+    "exercise_counts": {
+      "kimore_exercise_002": 57,
+      "kimore_exercise_003": 50,
+      "kimore_exercise_004": 48,
+      "kimore_exercise_005": 49,
+      "kimore_exercise_006": 51,
+      "kimore_exercise_007": 39,
+      "kimore_exercise_008": 57,
+      "kimore_exercise_009": 59
+    },
+    "label_counts": {
+      "KIMORE_GROUP_001": 108,
+      "KIMORE_GROUP_002": 158,
+      "KIMORE_GROUP_003": 32,
+      "KIMORE_GROUP_004": 74,
+      "KIMORE_GROUP_005": 38
+    },
+    "label_percentages": {
+      "KIMORE_GROUP_001": 0.2634146341463415,
+      "KIMORE_GROUP_002": 0.3853658536585366,
+      "KIMORE_GROUP_003": 0.07804878048780488,
+      "KIMORE_GROUP_004": 0.18048780487804877,
+      "KIMORE_GROUP_005": 0.09268292682926829
+    },
+    "missing_labels": [],
+    "present_labels": [
+      "KIMORE_GROUP_001",
+      "KIMORE_GROUP_002",
+      "KIMORE_GROUP_003",
+      "KIMORE_GROUP_004",
+      "KIMORE_GROUP_005"
+    ],
+    "samples": 410,
+    "source_counts": {
+      "KIMORE": 410
+    },
+    "split": "val",
+    "subject_count": 11,
+    "subject_counts_by_label": {
+      "KIMORE_GROUP_001": 3,
+      "KIMORE_GROUP_002": 4,
+      "KIMORE_GROUP_003": 1,
+      "KIMORE_GROUP_004": 2,
+      "KIMORE_GROUP_005": 1
+    }
+  },
+  "label_coverage_count": 5,
+  "label_coverage_fraction": 1.0,
+  "label_order": [
+    "KIMORE_GROUP_001",
+    "KIMORE_GROUP_002",
+    "KIMORE_GROUP_003",
+    "KIMORE_GROUP_004",
+    "KIMORE_GROUP_005"
+  ],
+  "macro_f1": 0.2192026074580684,
+  "macro_precision": 0.20595657050358068,
+  "macro_recall": 0.2367285006525513,
+  "missing_labels": [],
+  "per_class": {
+    "KIMORE_GROUP_001": {
+      "f1": 0.37554585152838427,
+      "precision": 0.35537190082644626,
+      "recall": 0.39814814814814814,
+      "support": 108
+    },
+    "KIMORE_GROUP_002": {
+      "f1": 0.4032258064516129,
+      "precision": 0.35046728971962615,
+      "recall": 0.47468354430379744,
+      "support": 158
+    },
+    "KIMORE_GROUP_003": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 32
+    },
+    "KIMORE_GROUP_004": {
+      "f1": 0.31724137931034485,
+      "precision": 0.323943661971831,
+      "recall": 0.3108108108108108,
+      "support": 74
+    },
+    "KIMORE_GROUP_005": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 38
+    }
+  },
+  "predicted_label_counts": {
+    "KIMORE_GROUP_001": 121,
+    "KIMORE_GROUP_002": 214,
+    "KIMORE_GROUP_003": 3,
+    "KIMORE_GROUP_004": 71,
+    "KIMORE_GROUP_005": 1
+  },
+  "present_labels": [
+    "KIMORE_GROUP_001",
+    "KIMORE_GROUP_002",
+    "KIMORE_GROUP_003",
+    "KIMORE_GROUP_004",
+    "KIMORE_GROUP_005"
+  ],
+  "support": 410,
+  "true_label_counts": {
+    "KIMORE_GROUP_001": 108,
+    "KIMORE_GROUP_002": 158,
+    "KIMORE_GROUP_003": 32,
+    "KIMORE_GROUP_004": 74,
+    "KIMORE_GROUP_005": 38
+  }
+}

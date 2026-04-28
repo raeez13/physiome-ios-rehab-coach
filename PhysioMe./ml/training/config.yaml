@@ -1,0 +1,84 @@
+seed: 42
+active_profile: all_v1_exercises
+
+dataset_profiles:
+  upper_body_only:
+    exercises:
+      - shoulder_rotation
+      - arm_raise
+      - shoulder_extension
+  lower_body_only:
+    exercises:
+      - deep_squat
+      - side_lunge
+      - active_straight_leg_raise
+  all_v1_exercises:
+    exercises:
+      - shoulder_rotation
+      - arm_raise
+      - shoulder_extension
+      - deep_squat
+      - side_lunge
+      - active_straight_leg_raise
+  kimore_all:
+    exercises:
+      - kimore_exercise_002
+      - kimore_exercise_003
+      - kimore_exercise_004
+      - kimore_exercise_005
+      - kimore_exercise_006
+      - kimore_exercise_007
+      - kimore_exercise_008
+      - kimore_exercise_009
+
+data_profiles:
+  all_v1_exercises:
+    train_npz: ml/processed/all_v1_exercises_splits/train.npz
+    val_npz: ml/processed/all_v1_exercises_splits/val.npz
+    test_npz: ml/processed/all_v1_exercises_splits/test.npz
+    output_dir: ml/models/runs/all_v1_exercises_base
+  kimore_all:
+    train_npz: ml/processed/kimore_only_splits/train.npz
+    val_npz: ml/processed/kimore_only_splits/val.npz
+    test_npz: ml/processed/kimore_only_splits/test.npz
+    output_dir: ml/models/runs/kimore_base
+
+data:
+  train_npz: ml/processed/all_v1_exercises_splits/train.npz
+  val_npz: ml/processed/all_v1_exercises_splits/val.npz
+  test_npz: ml/processed/all_v1_exercises_splits/test.npz
+  output_dir: ml/models/runs/all_v1_exercises_base
+
+model:
+  type: gru
+  hidden_size: 128
+  num_layers: 2
+  dropout: 0.25
+  bidirectional: true
+
+training:
+  mode: labeled_only
+  batch_size: 32
+  epochs: 40
+  patience: 8
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  class_weighting: balanced
+  loss: cross_entropy
+  focal_gamma: 2.0
+
+finetune:
+  batch_size: 16
+  epochs: 20
+  patience: 5
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  class_weighting: balanced
+  loss: cross_entropy
+  focal_gamma: 2.0
+
+feature_toggles:
+  use_angles: true
+  use_velocity: true
+  use_confidence: true
+  use_symmetry: true

@@ -1,0 +1,47 @@
+{
+  "exercise_counts": {
+    "kimore_exercise_002": 70,
+    "kimore_exercise_003": 56,
+    "kimore_exercise_004": 57,
+    "kimore_exercise_005": 59,
+    "kimore_exercise_006": 54,
+    "kimore_exercise_007": 65,
+    "kimore_exercise_008": 74,
+    "kimore_exercise_009": 69
+  },
+  "label_counts": {
+    "KIMORE_GROUP_001": 104,
+    "KIMORE_GROUP_002": 189,
+    "KIMORE_GROUP_003": 43,
+    "KIMORE_GROUP_004": 98,
+    "KIMORE_GROUP_005": 70
+  },
+  "label_percentages": {
+    "KIMORE_GROUP_001": 0.20634920634920634,
+    "KIMORE_GROUP_002": 0.375,
+    "KIMORE_GROUP_003": 0.08531746031746032,
+    "KIMORE_GROUP_004": 0.19444444444444445,
+    "KIMORE_GROUP_005": 0.1388888888888889
+  },
+  "missing_labels": [],
+  "present_labels": [
+    "KIMORE_GROUP_001",
+    "KIMORE_GROUP_002",
+    "KIMORE_GROUP_003",
+    "KIMORE_GROUP_004",
+    "KIMORE_GROUP_005"
+  ],
+  "samples": 504,
+  "source_counts": {
+    "KIMORE": 504
+  },
+  "split": "evaluation",
+  "subject_count": 14,
+  "subject_counts_by_label": {
+    "KIMORE_GROUP_001": 3,
+    "KIMORE_GROUP_002": 5,
+    "KIMORE_GROUP_003": 1,
+    "KIMORE_GROUP_004": 3,
+    "KIMORE_GROUP_005": 2
+  }
+}

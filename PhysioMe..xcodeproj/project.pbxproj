@@ -8,12 +8,13 @@
 
 /* Begin PBXFileReference section */
 		EE8F07722EB275FF00A3F8AA /* PhysioMe..app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhysioMe..app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEC49D8C2F675B5C0069949E /* ModelRunner.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = ModelRunner.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EE8F07742EB275FF00A3F8AA /* PhysioMe. */ = {
+		EE8F07742EB275FF00A3F8AA /* PhysioMe./App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PhysioMe.;
+			path = PhysioMe./App;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +33,7 @@
 		EE8F07692EB275FF00A3F8AA = {
 			isa = PBXGroup;
 			children = (
-				EE8F07742EB275FF00A3F8AA /* PhysioMe. */,
+				EE8F07742EB275FF00A3F8AA /* PhysioMe./App */,
 				EE8F07732EB275FF00A3F8AA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +42,13 @@
 			isa = PBXGroup;
 			children = (
 				EE8F07722EB275FF00A3F8AA /* PhysioMe..app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EEC49F0A2F675B5C0069949E /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,7 +69,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EE8F07742EB275FF00A3F8AA /* PhysioMe. */,
+				EE8F07742EB275FF00A3F8AA /* PhysioMe./App */,
 			);
 			name = PhysioMe.;
 			packageProductDependencies = (
@@ -97,6 +105,12 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EE8F07732EB275FF00A3F8AA /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = EEC49F0A2F675B5C0069949E /* Products */;
+					ProjectRef = EEC49D8C2F675B5C0069949E /* ModelRunner.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				EE8F07712EB275FF00A3F8AA /* PhysioMe. */,
@@ -270,6 +284,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "raeezjaldin.PhysioMe-";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -303,6 +318,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "raeezjaldin.PhysioMe-";
 				PRODUCT_NAME = "$(TARGET_NAME)";

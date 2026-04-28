@@ -1,0 +1,96 @@
+{
+  "train": {
+    "exercise_counts": {
+      "kimore_exercise_002": 267,
+      "kimore_exercise_003": 210,
+      "kimore_exercise_004": 218,
+      "kimore_exercise_005": 231,
+      "kimore_exercise_006": 234,
+      "kimore_exercise_007": 242,
+      "kimore_exercise_008": 230,
+      "kimore_exercise_009": 260
+    },
+    "label_counts": {
+      "KIMORE_GROUP_001": 400,
+      "KIMORE_GROUP_002": 690,
+      "KIMORE_GROUP_003": 207,
+      "KIMORE_GROUP_004": 358,
+      "KIMORE_GROUP_005": 237
+    },
+    "label_percentages": {
+      "KIMORE_GROUP_001": 0.21141649048625794,
+      "KIMORE_GROUP_002": 0.36469344608879495,
+      "KIMORE_GROUP_003": 0.10940803382663848,
+      "KIMORE_GROUP_004": 0.18921775898520085,
+      "KIMORE_GROUP_005": 0.12526427061310783
+    },
+    "missing_labels": [],
+    "present_labels": [
+      "KIMORE_GROUP_001",
+      "KIMORE_GROUP_002",
+      "KIMORE_GROUP_003",
+      "KIMORE_GROUP_004",
+      "KIMORE_GROUP_005"
+    ],
+    "samples": 1892,
+    "source_counts": {
+      "KIMORE": 1892
+    },
+    "split": "train",
+    "subject_count": 53,
+    "subject_counts_by_label": {
+      "KIMORE_GROUP_001": 11,
+      "KIMORE_GROUP_002": 18,
+      "KIMORE_GROUP_003": 6,
+      "KIMORE_GROUP_004": 11,
+      "KIMORE_GROUP_005": 7
+    }
+  },
+  "val": {
+    "exercise_counts": {
+      "kimore_exercise_002": 57,
+      "kimore_exercise_003": 50,
+      "kimore_exercise_004": 48,
+      "kimore_exercise_005": 49,
+      "kimore_exercise_006": 51,
+      "kimore_exercise_007": 39,
+      "kimore_exercise_008": 57,
+      "kimore_exercise_009": 59
+    },
+    "label_counts": {
+      "KIMORE_GROUP_001": 108,
+      "KIMORE_GROUP_002": 158,
+      "KIMORE_GROUP_003": 32,
+      "KIMORE_GROUP_004": 74,
+      "KIMORE_GROUP_005": 38
+    },
+    "label_percentages": {
+      "KIMORE_GROUP_001": 0.2634146341463415,
+      "KIMORE_GROUP_002": 0.3853658536585366,
+      "KIMORE_GROUP_003": 0.07804878048780488,
+      "KIMORE_GROUP_004": 0.18048780487804877,
+      "KIMORE_GROUP_005": 0.09268292682926829
+    },
+    "missing_labels": [],
+    "present_labels": [
+      "KIMORE_GROUP_001",
+      "KIMORE_GROUP_002",
+      "KIMORE_GROUP_003",
+      "KIMORE_GROUP_004",
+      "KIMORE_GROUP_005"
+    ],
+    "samples": 410,
+    "source_counts": {
+      "KIMORE": 410
+    },
+    "split": "val",
+    "subject_count": 11,
+    "subject_counts_by_label": {
+      "KIMORE_GROUP_001": 3,
+      "KIMORE_GROUP_002": 4,
+      "KIMORE_GROUP_003": 1,
+      "KIMORE_GROUP_004": 2,
+      "KIMORE_GROUP_005": 1
+    }
+  }
+}

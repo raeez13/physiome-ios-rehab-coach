@@ -1,0 +1,12 @@
+# Model IO Contract
+
+Export package: `ml/exports/StruggleClassifier_UI_PRMD_Base.mlpackage`
+
+- Input name: `pose_sequence`
+- Input tensor shape: `[1, 824, 99]`
+- Feature ordering: `left_ankle_confidence, left_ankle_right_ankle_dx, left_ankle_right_ankle_dy, left_ankle_vx, left_ankle_vy, left_ankle_x, left_ankle_y, left_elbow_angle, left_elbow_angle_velocity, left_elbow_confidence, left_elbow_right_elbow_dx, left_elbow_right_elbow_dy, left_elbow_vx, left_elbow_vy, left_elbow_x, left_elbow_y, left_hip_angle, left_hip_angle_velocity, left_hip_confidence, left_hip_right_hip_dx, left_hip_right_hip_dy, left_hip_vx, left_hip_vy, left_hip_x, left_hip_y, left_knee_angle, left_knee_angle_velocity, left_knee_confidence, left_knee_right_knee_dx, left_knee_right_knee_dy, left_knee_vx, left_knee_vy, left_knee_x, left_knee_y, left_shoulder_confidence, left_shoulder_right_shoulder_dx, left_shoulder_right_shoulder_dy, left_shoulder_vx, left_shoulder_vy, left_shoulder_x, left_shoulder_y, left_wrist_confidence, left_wrist_right_wrist_dx, left_wrist_right_wrist_dy, left_wrist_vx, left_wrist_vy, left_wrist_x, left_wrist_y, mid_hip_confidence, mid_hip_vx, mid_hip_vy, mid_hip_x, mid_hip_y, neck_confidence, neck_vx, neck_vy, neck_x, neck_y, right_ankle_confidence, right_ankle_vx, right_ankle_vy, right_ankle_x, right_ankle_y, right_elbow_angle, right_elbow_angle_velocity, right_elbow_confidence, right_elbow_vx, right_elbow_vy, right_elbow_x, right_elbow_y, right_hip_angle, right_hip_angle_velocity, right_hip_confidence, right_hip_vx, right_hip_vy, right_hip_x, right_hip_y, right_knee_angle, right_knee_angle_velocity, right_knee_confidence, right_knee_vx, right_knee_vy, right_knee_x, right_knee_y, right_shoulder_confidence, right_shoulder_vx, right_shoulder_vy, right_shoulder_x, right_shoulder_y, right_wrist_confidence, right_wrist_vx, right_wrist_vy, right_wrist_x, right_wrist_y, squat_depth_proxy, trunk_compensation_proxy, trunk_lean_proxy, upper_asymmetry_proxy, upper_limb_rom_proxy`
+- Label ordering: `OK`, `STRUGGLE`, `UNSAFE`
+- Predicted label output: `classLabel`
+- Predicted probabilities output: `classProbability`
+- Preprocessing notes: use the exact prepared temporal features produced by `ml/utils/feature_extraction.py` and the feature order saved in the checkpoint.
+- Exercise-family assumptions: v1 assumes one of `shoulder_rotation`, `arm_raise`, `shoulder_extension`, `deep_squat`, `side_lunge`, or `active_straight_leg_raise`.
